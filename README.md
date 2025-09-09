@@ -24,4 +24,4 @@ Accuracy: 0.9241  (9241/10000)
 
 ## Related Work
 This project was part of my **Matura Thesis** on handwritten digit recognition.  
-[Read the thesis (PDF)](https://github.com/MaelvonBueren/portfolio/blob/main/HandwrittenDigitRecognition.pdf)
+[Read the thesis (PDF)](https://github.com/MaelvonBueren/matura-thesis/blob/main/HandwrittenDigitRecognition.pdf)
